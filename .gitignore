@@ -1,0 +1,12 @@
+node_modules/
+.env*
+!.env.example
+.dev.vars
+.wrangler/
+dist/
+.vercel/
+.DS_Store
+
+# Real family photos for local testing, never committed
+.local-photos/
+apps/web/public/local-photos/
